@@ -38,16 +38,6 @@ Product & Technology specialist with 15+ years shipping AI, web, mobile, eCommer
 - Side-by-side views to weigh different assets and allocations.
 - Browser-based, no setup required.
 
-### [TaskZeno](https://www.taskzeno.com/)
-*Project management with task tracking and team analytics.*
-
-- Organise and prioritise tasks across a team.
-- Track progress and status in real time.
-- Collaboration features that keep everyone aligned.
-- Built-in AI analytics for insight into delivery and workload.
-- Clear visibility into team performance to streamline workflows.
-- Simple, focused project management in the browser.
-
 ### [Lingo.Casa](https://lingo.casa/)
 *Language-learning app with chatbots, lessons and games.*
 
@@ -57,6 +47,16 @@ Product & Technology specialist with 15+ years shipping AI, web, mobile, eCommer
 - Games that make daily practice engaging.
 - Choose your language and learn with AI tutors.
 - Adapts to your level as you progress.
+
+### [TaskZeno](https://www.taskzeno.com/)
+*Project management with task tracking and team analytics.*
+
+- Organise and prioritise tasks across a team.
+- Track progress and status in real time.
+- Collaboration features that keep everyone aligned.
+- Built-in AI analytics for insight into delivery and workload.
+- Clear visibility into team performance to streamline workflows.
+- Simple, focused project management in the browser.
 
 ### [SnappyType](https://www.snappytype.com/)
 *Typing-speed (WPM) trainer with courses and certificates.*
