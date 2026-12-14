@@ -1,4 +1,4 @@
-# Qaunain Meghjee — AI Projects
+# Qaunain Meghjee 
 
 Product & Technology specialist with 15+ years shipping AI, web, mobile, eCommerce and SaaS products. Below is a selection of AI-powered products I've built and run — ranging from focused experiments to full applications, many with AI agents built in.
 
